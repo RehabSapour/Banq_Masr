@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Banq Masr</string>
+    <string name="language" >العربية</string>
+    <string name="username_label">Username</string>
+    <string name="username_placeholder">Enter your username</string>
+    <string name="password_label">Password</string>
+    <string name="password_placeholder">Enter your password</string>
+    <string name="forgot_text">Forgot username/password?</string>
+    <string name="login_button">Login</string>
+    <string name="need_help">Need help?</string>
+    <string name="contact_us">Contact us</string>
+    <string name="our_products">Our Products</string>
+    <string name="exchange_rate">Exchange Rate</string>
+    <string name="security_tips">Security Tips</string>
+    <string name="nearest_branch">Nearest branch or ATM</string>
+</resources>

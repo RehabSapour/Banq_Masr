@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <string name="app_name">بنك مصر</string>
+        <string name="language">English</string>
+        <string name="username_label">اسم المستخدم</string>
+        <string name="username_placeholder">ادخل اسم المستخدم</string>
+        <string name="password_label">كلمة المرور</string>
+        <string name="password_placeholder">ادخل كلمة المرور</string>
+        <string name="forgot_text">نسيت اسم المستخدم / كلمة المرور؟</string>
+        <string name="login_button">تسجيل الدخول</string>
+        <string name="need_help">هل تحتاج إلى مساعدة؟</string>
+        <string name="contact_us">تواصل معنا</string>
+        <string name="our_products">منتجاتنا</string>
+        <string name="exchange_rate">أسعار الصرف</string>
+        <string name="security_tips">نصائح الأمان</string>
+        <string name="nearest_branch">أقرب فرع أو ماكينة</string>
+</resources>
